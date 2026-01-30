@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOX BTS - Espace Enseignant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">FOX</div>
+                <span>BTS</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html" class="active">Tableau de bord</a></li>
+                <li><a href="courses.html">Voir les cours</a></li>
+                <li><a href="#" class="logout-btn" onclick="logout()">Déconnexion</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="dashboard-container">
+        <!-- Header Section -->
+        <section class="dashboard-header">
+            <div class="header-content">
+                <h1>Bienvenue, <span id="teacherName">Enseignant</span></h1>
+                <p>Gérez vos cours et ressources pédagogiques</p>
+            </div>
+            <div class="header-stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="courseCount">0</div>
+                    <div class="stat-label">Cours créés</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Grid -->
+        <div class="dashboard-grid">
+            <!-- Add Course Form Section -->
+            <section class="form-section">
+                <div class="section-header">
+                    <h2>Ajouter un nouveau cours</h2>
+                    <p>Remplissez les informations ci-dessous</p>
+                </div>
+
+                <form id="courseForm" class="course-form">
+                    <!-- Course Title -->
+                    <div class="form-group">
+                        <label for="courseTitle">Titre du cours *</label>
+                        <input 
+                            type="text" 
+                            id="courseTitle" 
+                            name="courseTitle" 
+                            placeholder="Ex: Introduction à la programmation"
+                            required
+                        >
+                    </div>
+
+                    <!-- Course Description -->
+                    <div class="form-group">
+                        <label for="courseDescription">Description *</label>
+                        <textarea 
+                            id="courseDescription" 
+                            name="courseDescription" 
+                            placeholder="Décrivez le contenu de votre cours..."
+                            rows="4"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- Filière Select -->
+                    <div class="form-group">
+                        <label for="filiereSelect">Filière *</label>
+                        <select id="filiereSelect" name="filiere" required>
+                            <option value="">Sélectionnez une filière</option>
+                            <option value="Informatique">DAI</option>
+                            <option value="Gestion">PME</option>
+                            <option value="Commerce">EII</option>
+                            <option value="Industrie">DSI</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <!-- File Upload -->
+                    <div class="form-group">
+                        <label for="fileUpload">Fichiers (PDF, images, documents)</label>
+                        <div class="file-upload-wrapper">
+                            <input 
+                                type="file" 
+                                id="fileUpload" 
+                                name="files" 
+                                multiple
+                                accept=".pdf,.jpg,.jpeg,.png,.doc,.docx,.xls,.xlsx"
+                            >
+                            <div class="file-upload-area">
+                                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                    <path d="M20 8V32M8 20H32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 12L20 4L28 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <p><strong>Cliquez pour télécharger</strong> ou glissez vos fichiers</p>
+                                <span>PDF, images, documents (Max 10 fichiers)</span>
+                            </div>
+                        </div>
+                        <div id="fileList" class="file-list"></div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-btn">
+                        <span>Créer le cours</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Courses Display Section -->
+            <section class="courses-section">
+                <div class="section-header">
+                    <h2>Mes cours</h2>
+                    <p id="courseSubtitle">Aucun cours créé pour le moment</p>
+                </div>
+
+                <div id="coursesList" class="courses-grid">
+                    <!-- Courses will be added here dynamically -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

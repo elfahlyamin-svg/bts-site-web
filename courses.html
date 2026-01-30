@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOX BTS - Cours disponibles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="courses-page">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">BTS</div>
+                <span>Academy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="courses.html" class="active">Tous les cours</a></li>
+                <li><a href="index.html" class="login-link">Espace enseignant</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Découvrez nos cours BTS</h1>
+            <p>Accédez à une sélection complète de ressources pédagogiques pour votre formation</p>
+        </div>
+        <div class="hero-decoration">
+            <div class="decoration-shape shape-1"></div>
+            <div class="decoration-shape shape-2"></div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="courses-container">
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="filter-wrapper">
+                <div class="search-box">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M14 14L18 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Rechercher un cours..."
+                    >
+                </div>
+
+                <div class="filter-dropdown">
+                    <select id="filiereFilter">
+                        <option value="">Toutes les filières</option>
+                        <option value="Informatique">DAI</option>
+                        <option value="Gestion">PME</option>
+                        <option value="Commerce">EII</option>
+                        <option value="Industrie">ESA</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Grid -->
+        <section class="courses-grid-section">
+            <div id="coursesDisplayGrid" class="courses-display-grid">
+                <!-- Courses will be loaded here -->
+                <div class="empty-state">
+                    <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                        <path d="M20 15H60C62.2091 15 64 16.7909 64 19V65C64 67.2091 62.2091 69 60 69H20C17.7909 69 16 67.2091 16 65V19C16 16.7909 17.7909 15 20 15Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <path d="M24 25H56M24 40H56M24 55H40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <h3>Aucun cours disponible</h3>
+                    <p>Les cours apparaîtront ici une fois créés par les enseignants</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Stats -->
+        <section class="stats-section">
+            <div class="stats-wrapper">
+                <div class="stat-item">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-info">
+                        <h4 id="totalCourses">0</h4>
+                        <p>Cours disponibles</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-info">
+                        <h4 id="totalFilieres">0</h4>
+                        <p>Filières</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">📂</div>
+                    <div class="stat-info">
+                        <h4 id="totalFiles">0</h4>
+                        <p>Ressources</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 FOX BTS. Tous droits réservés.</p>
+            <p>Plateforme d'apprentissage pour la formation continue</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

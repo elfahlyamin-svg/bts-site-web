@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOX BTS - Connexion Enseignants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+    <div class="login-container">
+        <!-- Gradient Background Element -->
+        <div class="gradient-shape"></div>
+        
+        <!-- Login Card -->
+        <div class="login-card">
+            <!-- Header -->
+            <div class="login-header">
+                <div class="logo-circle">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <path d="M20 5L35 12V28L20 35L5 28V12L20 5Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <text x="20" y="24" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">BTS</text>
+                    </svg>
+                </div>
+                <h1>FOX BTS</h1>
+                <p>Plateforme d'apprentissage pour enseignants</p>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="login-form">
+                <!-- Username Input -->
+                <div class="form-group">
+                    <label for="username">Identifiant</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M3 15C3 12.2386 6.13401 10 10 10C13.866 10 17 12.2386 17 15" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username" 
+                            placeholder="Votre identifiant"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Password Input -->
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <div class="input-wrapper">
+                        <svg class="input-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <rect x="4" y="9" width="12" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M7 9V6C7 4.34315 8.34315 3 10 3C11.6569 3 13 4.34315 13 6V9" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="Votre mot de passe"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Error Message -->
+                <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+                <!-- Login Button -->
+                <button type="submit" class="login-button">
+                    <span>Se connecter</span>
+                    <svg class="button-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 1V19M19 10H1M10 1L18 9M10 1L2 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </button>
+
+                <!-- Demo Credentials -->
+                <div class="demo-info">
+                    <p><strong>Identifiant:</strong> elfahly</p>
+                    <p><strong>Mot de passe:</strong> 12345</p>
+                </div>
+            </form>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="floating-element float-1"></div>
+        <div class="floating-element float-2"></div>
+        <div class="floating-element float-3"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
